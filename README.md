@@ -3,15 +3,15 @@
 # Live-Like ORBIT · Full Config + Routes
 
 > [!NOTE]
-> **Live-Like ORBIT has evolved into [Spicy ORBIT](https://github.com/TomiNyxer/Spicy-ORBIT).** If you use SPT 5.0.x, check the new preset first. The original Live-Like downloads are still available below.
+> **Live-Like ORBIT has evolved into [Spicy ORBIT](https://github.com/TomiNyxer/Spicy-ORBIT).** If you use SPT 5.0.x, check the new preset first. Live-Like ORBIT is available exclusively on GitHub.
 
-[![Downloads](https://img.shields.io/github/downloads/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/total?style=flat-square&color=367352&include_prereleases=true)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Latest version](https://img.shields.io/github/v/release/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes?style=flat-square&color=367352&include_prereleases=true)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Release date](https://img.shields.io/github/release-date/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes?style=flat-square&color=367352&include_prereleases=true)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Stars](https://img.shields.io/github/stars/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes?style=flat-square&color=367352&include_prereleases=true)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/total?style=flat-square&color=367352)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Latest version](https://img.shields.io/github/v/release/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes?style=flat-square&color=367352&include_prereleases)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Release date](https://img.shields.io/github/release-date-pre/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes?style=flat-square&color=367352)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Stars](https://img.shields.io/github/stars/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes?style=flat-square&color=367352)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/stargazers)
 
 **Live-Like 1.5.0** · Original preset with Factory and Labs updates.
 
 [![Download 1.5.0](https://img.shields.io/badge/Download%201.5.0-367352?style=for-the-badge)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases/download/1.5.0/Live-Like.ORBIT.-.Full.Config.1.5.0.zip) [![Changelog](https://img.shields.io/badge/Changelog-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Feedback](https://img.shields.io/badge/Feedback-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/issues/new)
 
-[Installation](#installation) · [ORBIT on Forge](https://forge.sp-tarkov.com/mod/2706/orbit) · [TomiNXR](https://github.com/TomiNyxer)
+[Installation](#installation) · [TomiNXR](https://github.com/TomiNyxer)
 
 A ready-to-import ORBIT preset combining custom behaviour settings with coordinated zones and routes for more natural and varied raids.
 
@@ -19,7 +19,7 @@ It is designed to create believable PvP movement while balancing questing, looti
 
 ## Installation
 
-1. Install a compatible version of [ORBIT by Chazut](https://forge.sp-tarkov.com/mod/2706/orbit). Back up any custom settings you want to keep.
+1. Install a compatible version of ORBIT by Chazut. Back up any custom settings you want to keep.
 2. Download the [Live-Like ORBIT 1.5.0 ZIP](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases/download/1.5.0/Live-Like.ORBIT.-.Full.Config.1.5.0.zip) from **Assets**. GitHub’s *Source code* archives only contain the repository files.
 3. Extract the ZIP into your main SPT folder and start the SPT server.
 4. Open the [ORBIT dashboard](https://127.0.0.1:6969/orbit) on the server PC. If you changed the server address or port, use your own address.
@@ -64,6 +64,6 @@ Ghost movement, looting and simulated fights remain enabled. Sleep and wake beha
 
 ## Credits & feedback
 
-Thanks to **Chazut** for creating [ORBIT](https://forge.sp-tarkov.com/mod/2706/orbit), granting permission and helping me understand the technical details.
+Thanks to **Chazut** for creating ORBIT, granting permission and helping me understand the technical details.
 
 [Report an issue](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/issues/new) with your preset version, map, location, bot type and approximate raid time. Let me know if you saw it more than once.
