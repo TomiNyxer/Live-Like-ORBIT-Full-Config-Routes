@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/user-attachments/assets/dd46e05d-41b1-492b-813f-4f58e5b14a55" width="176" alt="Live-Like ORBIT artwork"></p>
+<img src="./assets/banner.png" width="100%" alt="Live-Like ORBIT">
 
 # Live-Like ORBIT · Full Config + Routes
 
