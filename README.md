@@ -5,9 +5,11 @@
 > [!NOTE]
 > **Live-Like ORBIT has evolved into [Spicy ORBIT](https://github.com/TomiNyxer/Spicy-ORBIT).** If you use SPT 5.0.x, check the new preset first. Live-Like ORBIT is available exclusively on GitHub.
 
-[![Downloads](https://img.shields.io/github/downloads/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/total?style=flat-square&color=367352)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Latest version](https://img.shields.io/github/v/release/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes?style=flat-square&color=367352&include_prereleases)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Release date](https://img.shields.io/github/release-date-pre/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes?style=flat-square&color=367352)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Stars](https://img.shields.io/github/stars/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes?style=flat-square&color=367352)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/total?style=flat-square&color=367352)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Version](https://img.shields.io/badge/version-1.5.0-367352?style=flat-square)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases/tag/1.5.0) [![SPT](https://img.shields.io/badge/SPT-4.1.x-367352?style=flat-square)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes#installation) [![Stars](https://img.shields.io/github/stars/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes?style=flat-square&color=367352)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/stargazers)
 
-**Live-Like 1.5.0** · Original preset with Factory and Labs updates.
+**1.5.0 · GitHub only · SPT 4.1.x and ORBIT 3.2.1**
+
+Version 1.5.0 adds routes through the Factory offices and both main floors of Labs.
 
 [![Download 1.5.0](https://img.shields.io/badge/Download%201.5.0-367352?style=for-the-badge)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases/download/1.5.0/Live-Like.ORBIT.-.Full.Config.1.5.0.zip) [![Changelog](https://img.shields.io/badge/Changelog-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Feedback](https://img.shields.io/badge/Feedback-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/issues/new)
 
@@ -19,7 +21,7 @@ It is designed to create believable PvP movement while balancing questing, looti
 
 ## Installation
 
-1. Install a compatible version of ORBIT by Chazut. Back up any custom settings you want to keep.
+1. Install [ORBIT 3.2.1 by Chazut](https://github.com/Chazut/ORBIT/releases/tag/3.2.1) for **SPT 4.1.x**. Back up any custom settings you want to keep.
 2. Download the [Live-Like ORBIT 1.5.0 ZIP](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases/download/1.5.0/Live-Like.ORBIT.-.Full.Config.1.5.0.zip) from **Assets**. GitHub’s *Source code* archives only contain the repository files.
 3. Extract the ZIP into your main SPT folder and start the SPT server.
 4. Open the [ORBIT dashboard](https://127.0.0.1:6969/orbit) on the server PC. If you changed the server address or port, use your own address.
