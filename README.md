@@ -1,41 +1,40 @@
-# Live-Like ORBIT – Full Config + Routes ![GitHub all releases](https://img.shields.io/github/downloads/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/total)
+<p align="center"><img src="https://github.com/user-attachments/assets/dd46e05d-41b1-492b-813f-4f58e5b14a55" width="176" alt="Live-Like ORBIT artwork"></p>
 
+# Live-Like ORBIT · Full Config + Routes
 
-<img width="400" height="400" alt="T7P8YXl8QYrdPDO20TU4jfbAMWVuuRnEwA3LzkIk" src="https://github.com/user-attachments/assets/dd46e05d-41b1-492b-813f-4f58e5b14a55" />
+> [!NOTE]
+> **Live-Like ORBIT has evolved into [Spicy ORBIT](https://github.com/TomiNyxer/Spicy-ORBIT).** If you use SPT 5.0.x, check the new preset first. The original Live-Like downloads are still available below.
 
-A complete, ready-to-import preset that combines ORBIT behaviour settings with matching routes for more varied and believable raids.
+[![Downloads](https://img.shields.io/github/downloads/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/total?style=flat-square&color=367352&include_prereleases=true)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Latest version](https://img.shields.io/github/v/release/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes?style=flat-square&color=367352&include_prereleases=true)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Release date](https://img.shields.io/github/release-date/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes?style=flat-square&color=367352&include_prereleases=true)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Stars](https://img.shields.io/github/stars/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes?style=flat-square&color=367352&include_prereleases=true)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/stargazers)
 
-## Information
+**Live-Like 1.5.0** · Original preset with Factory and Labs updates.
 
-### OVERVIEW
+[![Download 1.5.0](https://img.shields.io/badge/Download%201.5.0-367352?style=for-the-badge)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases/download/1.5.0/Live-Like.ORBIT.-.Full.Config.1.5.0.zip) [![Changelog](https://img.shields.io/badge/Changelog-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases) [![Feedback](https://img.shields.io/badge/Feedback-223A4C?style=for-the-badge)](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/issues/new)
+
+[Installation](#installation) · [ORBIT on Forge](https://forge.sp-tarkov.com/mod/2706/orbit) · [TomiNXR](https://github.com/TomiNyxer)
 
 A ready-to-import ORBIT preset combining custom behaviour settings with coordinated zones and routes for more natural and varied raids.
 
 It is designed to create believable PvP movement while balancing questing, looting, extraction, personalities and floor-aware PMC routing across supported maps.
 
+## Installation
 
-### INSTALLATION
+1. Install a compatible version of [ORBIT by Chazut](https://forge.sp-tarkov.com/mod/2706/orbit). Back up any custom settings you want to keep.
+2. Download the [Live-Like ORBIT 1.5.0 ZIP](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/releases/download/1.5.0/Live-Like.ORBIT.-.Full.Config.1.5.0.zip) from **Assets**. GitHub’s *Source code* archives only contain the repository files.
+3. Extract the ZIP into your main SPT folder and start the SPT server.
+4. Open the [ORBIT dashboard](https://127.0.0.1:6969/orbit) on the server PC. If you changed the server address or port, use your own address.
+5. Under **Presets**, find **Live-like ORBIT Preset** and click **Use preset**.
+6. Select **Config + Zones**, confirm with **Use preset**, then click **Save** in the top right.
 
--Extract the downloaded .zip file directly into your main SPT installation folder.
+<details>
+<summary><strong>Switch back or uninstall</strong></summary>
 
--Start the SPT Server.
+In **Presets**, select your previous preset, apply **Config + Zones** and click **Save**. To remove Live-Like ORBIT from the list, stop SPT and use the original ZIP as a file list. Remove only files unique to this preset. Restore any overwritten files from your backup and leave shared ORBIT folders intact.
 
--Open the ORBIT web interface: https://127.0.0.1:6969/orbit
+</details>
 
--Go to the Presets tab.
-
--Find Live-like ORBIT Preset and click Use Preset.
-
--Select both: Config + Zones
-
--Click Use Preset again to apply the preset.
-
--Press the Save button in the top right corner.
-
--Everything is now configured and ready to use.
-
-
-### DETAILED CHANGES
+<details>
+<summary><strong>How Live-Like changes raids</strong></summary>
 
 **More natural map flow**
 
@@ -61,16 +60,10 @@ Looting and squad splitting were adjusted to reduce unnecessary movement between
 
 Ghost movement, looting and simulated fights remain enabled. Sleep and wake behaviour was adjusted to reduce rapid switching, while bots not fully controlled by ORBIT are kept awake to avoid frozen encounters.
 
-### CREDITS & SUPPORT
+</details>
 
+## Credits & feedback
 
-[ORBIT] was created by **Chazut**. Special thanks to Chazut for permission, technical explanations and feedback that helped me a loot.
+Thanks to **Chazut** for creating [ORBIT](https://forge.sp-tarkov.com/mod/2706/orbit), granting permission and helping me understand the technical details.
 
-Feedback is welcome. When reporting unexpected bot movement, please include:
-
-- Map and location
-- Bot faction or personality, if known
-- Approximate raid time
-- What happened
-- Whether the behaviour occurred more than once
-
+[Report an issue](https://github.com/TomiNyxer/Live-Like-ORBIT-Full-Config-Routes/issues/new) with your preset version, map, location, bot type and approximate raid time. Let me know if you saw it more than once.
